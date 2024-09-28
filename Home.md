@@ -15,6 +15,9 @@ Welcome to the lab-gantt wiki!
 ### 3. Build Tools & Development Environment
 - **Vite** (Build tool): [Link](https://vitejs.dev/)
 - **TypeScript** (Typed JavaScript): [Link](https://www.typescriptlang.org/)
+- **Node.js** (JavaScript runtime): [Link](https://nodejs.org/)
+- **corepack** (Node.js package manager version manager): [Link](https://nodejs.org/api/corepack.html)
+- **pnpm** (Fast and disk space efficient package manager): [Link](https://pnpm.io/)
 
 ### 4. Version Control & Automation
 - **GitHub Actions** (Automation tool): [Link](https://github.com/features/actions)
